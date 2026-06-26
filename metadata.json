@@ -1,0 +1,6 @@
+{
+  "name": "Well Care Dental Clinic",
+  "description": "Premium, fully responsive website for Well Care Dental Clinic featuring online appointment booking, services catalog, testimonials, interactive before/after transformation, and a clinician's dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
